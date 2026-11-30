@@ -175,15 +175,15 @@ var Tools = map[string]string{
 	"golangci-lint": "2.15.0",
 	"go-task":       "3.53.1",
 	"rust":          "1.99.1",
-	"rust-analyzer": "2026-11-16",
-	"nodejs":        "24.22.2",
+	"rust-analyzer": "2026-11-23",
+	"nodejs":        "24.22.3",
 	"pnpm":          "12.9.0",
-	"git":           "2.56.0",
+	"git":           "2.56.1",
 	"docker":        "29.9.3",
 	"k3d":           "5.9.0",
 	"ctlptl":        "0.9.6",
-	"claude-code":   "2.1.329",
-	"infer":         "0.267.0",
+	"claude-code":   "2.1.332",
+	"infer":         "0.269.1",
 }
 
 // Actions pins the GitHub Actions referenced by the generated workflows
