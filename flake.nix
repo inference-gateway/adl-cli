@@ -18,7 +18,7 @@
         pkgs = import nixpkgs { inherit system; };
         inherit (pkgs) lib;
 
-        version = "0.68.10";
+        version = "0.68.11";
 
         adl = pkgs.buildGo127Module (finalAttrs: {
           __structuredAttrs = true;

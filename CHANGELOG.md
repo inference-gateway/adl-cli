@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file.
 
+## [0.68.11](https://github.com/inference-gateway/adl-cli/compare/v0.68.10...v0.68.11) (2026-12-05)
+
+### 🔧 Miscellaneous
+
+* **deps:** bump template pins to latest ([#525](https://github.com/inference-gateway/adl-cli/issues/525)) ([ef3eb51](https://github.com/inference-gateway/adl-cli/commit/ef3eb51a462c9081931f941bef55963176df186e))
+* **deps:** bump template pins to latest ([#526](https://github.com/inference-gateway/adl-cli/issues/526)) ([bc64f11](https://github.com/inference-gateway/adl-cli/commit/bc64f115a5cfb1f23bdd7688e63f04aa181b274e))
+
 ## [0.68.10](https://github.com/inference-gateway/adl-cli/compare/v0.68.9...v0.68.10) (2026-11-27)
 
 ### 📚 Documentation
