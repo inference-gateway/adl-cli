@@ -119,7 +119,7 @@ var GoBuiltins = map[string]string{
 // activate.
 var CargoBuiltinDeps = map[string]string{
 	"inference-gateway-adk": "0.18.2",
-	"inference-gateway-sdk": "0.34.0",
+	"inference-gateway-sdk": "0.37.0",
 	"tokio":                 "1",
 	"tracing":               "0.1",
 	"tracing-subscriber":    "0.3",
@@ -149,9 +149,9 @@ var CargoBuiltinDevDeps = map[string]string{
 // they still count as built-ins for vendor conflict checks so users can't
 // downgrade them below what the ADK needs.
 var GoTelemetryDeps = map[string]string{
-	"go.opentelemetry.io/otel":       "v1.47.0",
-	"go.opentelemetry.io/otel/sdk":   "v1.47.0",
-	"go.opentelemetry.io/otel/trace": "v1.47.0",
+	"go.opentelemetry.io/otel":       "v1.48.0",
+	"go.opentelemetry.io/otel/sdk":   "v1.48.0",
+	"go.opentelemetry.io/otel/trace": "v1.48.0",
 }
 
 // NpmBuiltinDeps / NpmBuiltinDevDeps mirror the package.json template.
@@ -162,7 +162,7 @@ var NpmBuiltinDeps = map[string]string{
 }
 var NpmBuiltinDevDeps = map[string]string{
 	"@types/node": "^26.6.11",
-	"prettier":    "^3.10.1",
+	"prettier":    "^3.10.2",
 	"tsx":         "^4.23.15",
 	"typescript":  "^7.0.2",
 }
@@ -183,7 +183,7 @@ var Tools = map[string]string{
 	"k3d":           "5.9.0",
 	"ctlptl":        "0.9.6",
 	"claude-code":   "2.1.332",
-	"infer":         "0.269.1",
+	"infer":         "0.270.0",
 }
 
 // Actions pins the GitHub Actions referenced by the generated workflows
@@ -193,8 +193,8 @@ var Actions = map[string]string{
 	"actions/checkout":                     "v7.0.1",
 	"actions/create-github-app-token":      "v3.4.0",
 	"actions/setup-go":                     "v7.1.0",
-	"actions/setup-node":                   "v7.1.0",
-	"anthropics/claude-code-action":        "v1.0.290",
+	"actions/setup-node":                   "v7.2.0",
+	"anthropics/claude-code-action":        "v1.0.295",
 	"arduino/setup-task":                   "v3.0.0",
 	"azure/setup-kubectl":                  "v5.2.0",
 	"docker/login-action":                  "v4.8.0",
