@@ -1,6 +1,8 @@
 module github.com/inference-gateway/adl-cli
 
-go 1.27.4
+go 1.27.3
+
+toolchain go1.27.4
 
 require (
 	charm.land/huh/v2 v2.0.3
