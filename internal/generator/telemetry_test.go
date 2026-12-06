@@ -28,7 +28,7 @@ func telemetryADL(enabled bool) *schema.ADL {
 			Language: schema.Language{
 				Go: &schema.GoConfig{
 					Module:  "github.com/example/telemetry-agent",
-					Version: "1.27.3",
+					Version: "1.27.4",
 				},
 			},
 			Tools: []schema.Tool{{ID: "read"}},
