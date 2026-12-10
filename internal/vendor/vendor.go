@@ -105,7 +105,7 @@ func Resolve(raws []string, builtins map[string]string, depGroup string) ([]Entr
 // tests will fail loudly if a built-in is added there without being
 // mirrored here.
 var GoBuiltins = map[string]string{
-	"github.com/inference-gateway/adk":  "v0.35.2",
+	"github.com/inference-gateway/adk":  "v0.35.3",
 	"github.com/sethvargo/go-envconfig": "v1.4.3",
 	"github.com/spf13/cobra":            "v1.10.2",
 	"go.uber.org/zap":                   "v1.28.0",
@@ -118,7 +118,7 @@ var GoBuiltins = map[string]string{
 // them all so users can't shadow them regardless of which features they
 // activate.
 var CargoBuiltinDeps = map[string]string{
-	"inference-gateway-adk": "0.19.0",
+	"inference-gateway-adk": "0.19.1",
 	"inference-gateway-sdk": "0.37.1",
 	"tokio":                 "1",
 	"tracing":               "0.1",
@@ -179,11 +179,11 @@ var Tools = map[string]string{
 	"nodejs":        "24.22.3",
 	"pnpm":          "12.9.0",
 	"git":           "2.56.1",
-	"docker":        "29.9.3",
+	"docker":        "29.10.1",
 	"k3d":           "5.9.0",
 	"ctlptl":        "0.9.6",
-	"claude-code":   "2.1.332",
-	"infer":         "0.270.3",
+	"claude-code":   "2.1.336",
+	"infer":         "0.275.0",
 }
 
 // Actions pins the GitHub Actions referenced by the generated workflows
@@ -205,8 +205,8 @@ var Actions = map[string]string{
 	"google-github-actions/auth":           "v3.0.0",
 	"google-github-actions/run-gemini-cli": "v0.1.22",
 	"google-github-actions/setup-gcloud":   "v3.0.1",
-	"inference-gateway/infer-action":       "v0.60.2",
-	"openai/codex-action":                  "v1.14",
+	"inference-gateway/infer-action":       "v0.60.4",
+	"openai/codex-action":                  "v1.15",
 	"oven-sh/setup-bun":                    "v2.2.0",
 	"peter-evans/create-pull-request":      "v8.1.3",
 }
