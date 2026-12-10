@@ -2,6 +2,19 @@
 
 All notable changes to this project will be documented in this file.
 
+## [0.68.12](https://github.com/inference-gateway/adl-cli/compare/v0.68.11...v0.68.12) (2026-12-10)
+
+### 👷 CI
+
+* **release:** bump semantic-release to 26.0.1 on node 26 ([#529](https://github.com/inference-gateway/adl-cli/issues/529)) ([8b3a62b](https://github.com/inference-gateway/adl-cli/commit/8b3a62b717399d2ec8c0686baadbf62c20233f25))
+
+### 🔧 Miscellaneous
+
+* **deps:** bump actions/setup-node ([#528](https://github.com/inference-gateway/adl-cli/issues/528)) ([ee1f39e](https://github.com/inference-gateway/adl-cli/commit/ee1f39e303f223c87da3ce854350589bfbda8244))
+* **deps:** bump flox dependencies to latest ([#527](https://github.com/inference-gateway/adl-cli/issues/527)) ([0d88dae](https://github.com/inference-gateway/adl-cli/commit/0d88dae77556af90b02499bac070da30721a3f63))
+* **deps:** bump template pins to latest ([#530](https://github.com/inference-gateway/adl-cli/issues/530)) ([7241b4d](https://github.com/inference-gateway/adl-cli/commit/7241b4d2b245a40ab6dd4c489eec8af992bff967))
+* **deps:** bump template pins to latest ([#531](https://github.com/inference-gateway/adl-cli/issues/531)) ([370dda7](https://github.com/inference-gateway/adl-cli/commit/370dda71d3d70ac7a24a65ac273dd99ab05f28cc))
+
 ## [0.68.11](https://github.com/inference-gateway/adl-cli/compare/v0.68.10...v0.68.11) (2026-12-05)
 
 ### 🔧 Miscellaneous
