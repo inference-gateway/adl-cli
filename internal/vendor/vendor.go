@@ -161,7 +161,7 @@ var NpmBuiltinDeps = map[string]string{
 	"@inference-gateway/adk": "0.22.0",
 }
 var NpmBuiltinDevDeps = map[string]string{
-	"@types/node": "^26.6.11",
+	"@types/node": "^26.6.12",
 	"prettier":    "^3.10.2",
 	"tsx":         "^4.23.15",
 	"typescript":  "^7.0.2",
