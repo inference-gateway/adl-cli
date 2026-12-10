@@ -175,7 +175,7 @@ var Tools = map[string]string{
 	"golangci-lint": "2.15.0",
 	"go-task":       "3.53.1",
 	"rust":          "1.99.1",
-	"rust-analyzer": "2026-11-23",
+	"rust-analyzer": "::warning::rust-analyzer@::warning::rust-analyzer@2026-11-23",
 	"nodejs":        "24.22.3",
 	"pnpm":          "12.9.0",
 	"git":           "2.56.1",
