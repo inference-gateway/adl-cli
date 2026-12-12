@@ -183,7 +183,7 @@ var Tools = map[string]string{
 	"k3d":           "5.9.0",
 	"ctlptl":        "0.9.6",
 	"claude-code":   "2.1.336",
-	"infer":         "0.275.0",
+	"infer":         "0.275.1",
 }
 
 // Actions pins the GitHub Actions referenced by the generated workflows
@@ -194,7 +194,7 @@ var Actions = map[string]string{
 	"actions/create-github-app-token":      "v3.4.0",
 	"actions/setup-go":                     "v7.1.0",
 	"actions/setup-node":                   "v7.2.0",
-	"anthropics/claude-code-action":        "v1.0.296",
+	"anthropics/claude-code-action":        "v1.0.298",
 	"arduino/setup-task":                   "v3.0.0",
 	"azure/setup-kubectl":                  "v5.2.0",
 	"docker/login-action":                  "v4.8.0",
