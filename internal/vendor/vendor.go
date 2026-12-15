@@ -162,8 +162,8 @@ var NpmBuiltinDeps = map[string]string{
 }
 var NpmBuiltinDevDeps = map[string]string{
 	"@types/node": "^26.6.12",
-	"prettier":    "^3.10.2",
-	"tsx":         "^4.23.15",
+	"prettier":    "^3.10.3",
+	"tsx":         "^4.23.16",
 	"typescript":  "^7.0.2",
 }
 
@@ -172,18 +172,18 @@ var NpmBuiltinDevDeps = map[string]string{
 // add their own `^` / `v` prefix as the target format requires.
 var Tools = map[string]string{
 	"flox-schema":   "1.19.0",
-	"golangci-lint": "2.15.0",
+	"golangci-lint": "2.16.0",
 	"go-task":       "3.53.1",
 	"rust":          "1.99.1",
-	"rust-analyzer": "2026-11-23",
+	"rust-analyzer": "2026-12-07",
 	"nodejs":        "24.22.3",
 	"pnpm":          "12.9.0",
 	"git":           "2.56.1",
 	"docker":        "29.10.1",
 	"k3d":           "5.9.0",
 	"ctlptl":        "0.9.6",
-	"claude-code":   "2.1.336",
-	"infer":         "0.275.1",
+	"claude-code":   "2.1.337",
+	"infer":         "0.276.2",
 }
 
 // Actions pins the GitHub Actions referenced by the generated workflows
@@ -208,19 +208,19 @@ var Actions = map[string]string{
 	"inference-gateway/infer-action":       "v0.60.4",
 	"openai/codex-action":                  "v1.15",
 	"oven-sh/setup-bun":                    "v2.2.0",
-	"peter-evans/create-pull-request":      "v8.1.3",
+	"peter-evans/create-pull-request":      "v8.1.4",
 }
 
 // Release pins the semantic-release npm packages the generated CD
 // workflow installs into a throwaway package.json.
 var Release = map[string]string{
 	"semantic-release":                           "26.0.2",
-	"@semantic-release/commit-analyzer":          "13.0.1",
-	"@semantic-release/release-notes-generator":  "14.1.1",
-	"@semantic-release/changelog":                "7.0.0",
-	"@semantic-release/exec":                     "7.1.0",
-	"@semantic-release/git":                      "11.0.1",
-	"@semantic-release/github":                   "12.0.11",
+	"@semantic-release/commit-analyzer":          "14.0.0",
+	"@semantic-release/release-notes-generator":  "15.0.1",
+	"@semantic-release/changelog":                "8.0.0",
+	"@semantic-release/exec":                     "8.0.0",
+	"@semantic-release/git":                      "12.0.0",
+	"@semantic-release/github":                   "13.0.0",
 	"conventional-changelog-conventionalcommits": "10.4.1",
 	"conventional-changelog-writer":              "^9.3.0",
 }
