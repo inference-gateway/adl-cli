@@ -477,11 +477,11 @@ func TestGenerator_AI_InferSandboxInstall(t *testing.T) {
 		mustGenerate(t, manifest, out, Config{Overwrite: true, Version: "test"})
 
 		infer := readGenerated(t, out, ".github/workflows/infer.yml")
-		assertContains(t, infer, "flox/install-flox-action@v2.7.0", "Infer workflow body")
+		assertContains(t, infer, "flox/install-flox-action@v2.8.0", "Infer workflow body")
 		assertContains(t, infer, ",^flox( .*)?$", "Infer workflow bash-allow-append")
 
 		claude := readGenerated(t, out, ".github/workflows/claude.yml")
-		assertContains(t, claude, "flox/install-flox-action@v2.7.0", "Claude Code workflow body")
+		assertContains(t, claude, "flox/install-flox-action@v2.8.0", "Claude Code workflow body")
 		assertContains(t, claude, "Bash(flox:*)", "Claude Code workflow allowedTools")
 	})
 

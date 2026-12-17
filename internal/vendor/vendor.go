@@ -182,7 +182,7 @@ var Tools = map[string]string{
 	"docker":        "29.10.1",
 	"k3d":           "5.9.0",
 	"ctlptl":        "0.9.6",
-	"claude-code":   "2.1.337",
+	"claude-code":   "2.1.345",
 	"infer":         "0.276.2",
 }
 
@@ -200,7 +200,7 @@ var Actions = map[string]string{
 	"docker/login-action":                  "v4.8.0",
 	"docker/setup-buildx-action":           "v4.4.1",
 	"docker/setup-qemu-action":             "v4.4.0",
-	"flox/install-flox-action":             "v2.7.0",
+	"flox/install-flox-action":             "v2.8.0",
 	"golangci/golangci-lint-action":        "v9.3.0",
 	"google-github-actions/auth":           "v3.0.0",
 	"google-github-actions/run-gemini-cli": "v0.1.22",
