@@ -2,6 +2,14 @@
 
 All notable changes to this project will be documented in this file.
 
+## [0.68.14](https://github.com/inference-gateway/adl-cli/compare/v0.68.13...v0.68.14) (2026-12-17)
+
+### 🔧 Miscellaneous
+
+* **deps:** bump golang.org/x/term ([#535](https://github.com/inference-gateway/adl-cli/issues/535)) ([9399acc](https://github.com/inference-gateway/adl-cli/commit/9399acce5f596b2f107ac7dff9506594d22f978c))
+* **deps:** bump template pins to latest ([#536](https://github.com/inference-gateway/adl-cli/issues/536)) ([12cfa19](https://github.com/inference-gateway/adl-cli/commit/12cfa197b121391066944a2c2505c6972c64ca7a))
+* **deps:** bump template pins to latest ([#537](https://github.com/inference-gateway/adl-cli/issues/537)) ([0f407dd](https://github.com/inference-gateway/adl-cli/commit/0f407ddd9f184143a45f96a60f7c5a36daf911c0))
+
 ## [0.68.13](https://github.com/inference-gateway/adl-cli/compare/v0.68.12...v0.68.13) (2026-12-12)
 
 ### 🔧 Miscellaneous
