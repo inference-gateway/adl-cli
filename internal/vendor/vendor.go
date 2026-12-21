@@ -164,7 +164,7 @@ var NpmBuiltinDevDeps = map[string]string{
 	"@types/node": "^26.6.12",
 	"prettier":    "^3.10.3",
 	"tsx":         "^4.23.16",
-	"typescript":  "^7.0.2",
+	"typescript":  "^7.1.2",
 }
 
 // Tools pins the toolchain / sandbox package versions the generated Flox
@@ -175,15 +175,15 @@ var Tools = map[string]string{
 	"golangci-lint": "2.16.0",
 	"go-task":       "3.53.1",
 	"rust":          "1.99.1",
-	"rust-analyzer": "2026-12-07",
+	"rust-analyzer": "2026-12-14",
 	"nodejs":        "24.22.3",
 	"pnpm":          "12.9.0",
 	"git":           "2.56.1",
 	"docker":        "29.10.1",
 	"k3d":           "5.9.0",
 	"ctlptl":        "0.9.6",
-	"claude-code":   "2.1.345",
-	"infer":         "0.276.2",
+	"claude-code":   "2.1.347",
+	"infer":         "0.276.3",
 }
 
 // Actions pins the GitHub Actions referenced by the generated workflows
@@ -191,7 +191,7 @@ var Tools = map[string]string{
 var Actions = map[string]string{
 	"actions/cache":                        "v6.1.0",
 	"actions/checkout":                     "v7.0.1",
-	"actions/create-github-app-token":      "v3.4.0",
+	"actions/create-github-app-token":      "v3.5.0",
 	"actions/setup-go":                     "v7.1.0",
 	"actions/setup-node":                   "v7.2.0",
 	"anthropics/claude-code-action":        "v1.0.298",
@@ -201,12 +201,12 @@ var Actions = map[string]string{
 	"docker/setup-buildx-action":           "v4.4.1",
 	"docker/setup-qemu-action":             "v4.4.0",
 	"flox/install-flox-action":             "v2.8.0",
-	"golangci/golangci-lint-action":        "v9.3.0",
-	"google-github-actions/auth":           "v3.0.0",
+	"golangci/golangci-lint-action":        "v10.0.0",
+	"google-github-actions/auth":           "v3.1.0",
 	"google-github-actions/run-gemini-cli": "v0.1.22",
 	"google-github-actions/setup-gcloud":   "v3.0.1",
 	"inference-gateway/infer-action":       "v0.60.4",
-	"openai/codex-action":                  "v1.15",
+	"openai/codex-action":                  "v1.16",
 	"oven-sh/setup-bun":                    "v2.2.0",
 	"peter-evans/create-pull-request":      "v8.1.4",
 }
@@ -214,14 +214,14 @@ var Actions = map[string]string{
 // Release pins the semantic-release npm packages the generated CD
 // workflow installs into a throwaway package.json.
 var Release = map[string]string{
-	"semantic-release":                           "26.0.2",
+	"semantic-release":                           "26.0.3",
 	"@semantic-release/commit-analyzer":          "14.0.0",
 	"@semantic-release/release-notes-generator":  "15.0.1",
 	"@semantic-release/changelog":                "8.0.0",
-	"@semantic-release/exec":                     "8.0.0",
+	"@semantic-release/exec":                     "8.0.1",
 	"@semantic-release/git":                      "12.0.0",
-	"@semantic-release/github":                   "13.0.0",
-	"conventional-changelog-conventionalcommits": "10.4.1",
+	"@semantic-release/github":                   "13.0.2",
+	"conventional-changelog-conventionalcommits": "10.4.3",
 	"conventional-changelog-writer":              "^9.3.0",
 }
 
