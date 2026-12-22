@@ -310,7 +310,7 @@ func TestGenerator_AI_ClaudeWorkflowGoContent(t *testing.T) {
 	assertNotContains(t, body, "Set up Rust", "Claude Code workflow body (go)")
 	assertNotContains(t, body, "actions-rs/toolchain", "Claude Code workflow body (go)")
 
-	assertContains(t, body, "actions/create-github-app-token@v3.4.0", "Claude Code workflow body")
+	assertContains(t, body, "actions/create-github-app-token@v3.5.0", "Claude Code workflow body")
 	assertContains(t, body, "token: ${{ steps.app-token.outputs.token }}", "Claude Code workflow checkout token")
 	if strings.Index(body, "Generate GitHub App token") > strings.Index(body, "Checkout repository") {
 		t.Errorf("Claude Code workflow: 'Generate GitHub App token' must come before 'Checkout repository'")
