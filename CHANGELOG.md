@@ -2,6 +2,21 @@
 
 All notable changes to this project will be documented in this file.
 
+## [0.68.15](https://github.com/inference-gateway/adl-cli/compare/v0.68.14...v0.68.15) (2026-12-28)
+
+### 👷 CI
+
+* set up orchestrators from repos.yaml ([#540](https://github.com/inference-gateway/adl-cli/issues/540)) ([b0c4311](https://github.com/inference-gateway/adl-cli/commit/b0c4311ce7ab55de099f47bfff195712fade622b))
+
+### 🔧 Miscellaneous
+
+* **deps:** bump github.com/go-viper/mapstructure/v2 ([#543](https://github.com/inference-gateway/adl-cli/issues/543)) ([d4fc105](https://github.com/inference-gateway/adl-cli/commit/d4fc105d7129495220b4c889b2c5040892aaaa62))
+* **deps:** bump peter-evans/create-pull-request ([#538](https://github.com/inference-gateway/adl-cli/issues/538)) ([899f32d](https://github.com/inference-gateway/adl-cli/commit/899f32d0a9680adccbb35e5ed0368bb58363a727))
+* **deps:** bump template pins to latest ([#539](https://github.com/inference-gateway/adl-cli/issues/539)) ([c731491](https://github.com/inference-gateway/adl-cli/commit/c73149151a219b85a81cca2e8634213ff8a1ac4a))
+* **deps:** bump template pins to latest ([#541](https://github.com/inference-gateway/adl-cli/issues/541)) ([8e5951d](https://github.com/inference-gateway/adl-cli/commit/8e5951d89d0398fdecda88ebeee4f4d8d94f6028))
+* **deps:** bump template pins to latest ([#544](https://github.com/inference-gateway/adl-cli/issues/544)) ([0249114](https://github.com/inference-gateway/adl-cli/commit/02491140eb4ff717de662eeb36ab89524b5efd7b))
+* **deps:** bump the github-actions group with 2 updates ([#542](https://github.com/inference-gateway/adl-cli/issues/542)) ([7178c6b](https://github.com/inference-gateway/adl-cli/commit/7178c6b92f42ca25bd3ad5876778088193a590cf))
+
 ## [0.68.14](https://github.com/inference-gateway/adl-cli/compare/v0.68.13...v0.68.14) (2026-12-17)
 
 ### 🔧 Miscellaneous
