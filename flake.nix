@@ -18,7 +18,7 @@
         pkgs = import nixpkgs { inherit system; };
         inherit (pkgs) lib;
 
-        version = "0.68.15";
+        version = "0.68.16";
 
         adl = pkgs.buildGo127Module (finalAttrs: {
           __structuredAttrs = true;
@@ -48,7 +48,7 @@
               );
           };
 
-          vendorHash = "sha256-lsIcPZ3IUKCISxgU/0zh/vIQ9GxmRHFzBNSuhXBmlMY=";
+          vendorHash = "sha256-7UzxKnY7OwSrB9ZXouY+UCsIhYvXwZboHpBFskrgxYU=";
 
           goSum = ./go.sum;
 
