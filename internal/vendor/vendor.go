@@ -105,7 +105,7 @@ func Resolve(raws []string, builtins map[string]string, depGroup string) ([]Entr
 // tests will fail loudly if a built-in is added there without being
 // mirrored here.
 var GoBuiltins = map[string]string{
-	"github.com/inference-gateway/adk":  "v0.35.3",
+	"github.com/inference-gateway/adk":  "v0.36.0",
 	"github.com/sethvargo/go-envconfig": "v1.4.3",
 	"github.com/spf13/cobra":            "v1.10.2",
 	"go.uber.org/zap":                   "v1.28.0",
@@ -163,7 +163,7 @@ var NpmBuiltinDeps = map[string]string{
 var NpmBuiltinDevDeps = map[string]string{
 	"@types/node": "^26.6.12",
 	"prettier":    "^3.10.3",
-	"tsx":         "^4.23.16",
+	"tsx":         "^4.23.18",
 	"typescript":  "^7.1.2",
 }
 
@@ -208,7 +208,7 @@ var Actions = map[string]string{
 	"inference-gateway/infer-action":       "v0.60.5",
 	"openai/codex-action":                  "v1.16",
 	"oven-sh/setup-bun":                    "v2.2.0",
-	"peter-evans/create-pull-request":      "v8.1.4",
+	"peter-evans/create-pull-request":      "v8.1.5",
 }
 
 // Release pins the semantic-release npm packages the generated CD
